@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingenieer | Engineering Excellence</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top utility bar -->
+  <header class="utility-bar">
+    <div class="utility-inner">
+      <div class="utility-left">
+        <span class="globe-icon" aria-hidden="true">&#127760;</span>
+        <button class="utility-link dropdown-trigger" aria-expanded="false">
+          International <span class="arrow">&#9660;</span>
+        </button>
+        <a href="#" class="utility-link">Providing engineering for business <span class="arrow-right">&#8594;</span></a>
+      </div>
+      <div class="utility-right">
+        <a href="#" class="utility-link">Multimedia</a>
+        <a href="#" class="utility-link">Contact us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main navigation -->
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">IE</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="#" class="nav-link">What We Do</a></li>
+        <li><a href="#" class="nav-link">Our Company</a></li>
+        <li><a href="#" class="nav-link">Investors</a></li>
+        <li><a href="#" class="nav-link">News & Events</a></li>
+        <li><a href="#" class="nav-link">Careers</a></li>
+      </ul>
+      <div class="search-wrap">
+        <input type="search" class="search-input" placeholder="Search" aria-label="Search">
+        <button type="button" class="search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero carousel -->
+  <section class="hero" aria-label="Featured content">
+    <div class="hero-slides">
+      <div class="hero-slide active" data-index="0" style="--bg: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-line">NEXT GENERATION</span>
+            <span class="hero-title-line">RIB FOR THE UK ROYAL NAVY</span>
+          </h1>
+        </div>
+      </div>
+      <div class="hero-slide" data-index="1" style="--bg: url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-line">DOWNSELECTED FOR</span>
+            <span class="hero-title-line">USMC ACV 1.1 PROGRAM</span>
+          </h1>
+        </div>
+      </div>
+      <div class="hero-slide" data-index="2" style="--bg: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-line">INTEGRATED CYBER</span>
+            <span class="hero-title-line">DEFENCE SOLUTIONS</span>
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-brand">
+      <span class="hero-brand-name">INGENIEER</span>
+      <span class="hero-brand-tagline">INSPIRED WORK</span>
+    </div>
+
+    <button type="button" class="hero-nav hero-prev" aria-label="Previous slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button type="button" class="hero-nav hero-next" aria-label="Next slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </section>
+
+  <!-- Feature thumbnails (carousel indicators) -->
+  <section class="featurettes">
+    <div class="featurettes-inner">
+      <button type="button" class="featurette active" data-slide="0">
+        <div class="featurette-img" style="background-image: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400')"></div>
+        <span class="featurette-text">NEXT GENERATION RIB FOR THE UK ROYAL NAVY</span>
+      </button>
+      <button type="button" class="featurette" data-slide="1">
+        <div class="featurette-img" style="background-image: url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400')"></div>
+        <span class="featurette-text">DOWNSELECTED FOR USMC ACV 1.1 PROGRAM</span>
+      </button>
+      <button type="button" class="featurette" data-slide="2">
+        <div class="featurette-img" style="background-image: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400')"></div>
+        <span class="featurette-text">INTEGRATED CYBER DEFENCE SOLUTIONS</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- News & Events -->
+  <section class="news-section">
+    <div class="section-inner">
+      <div class="news-track-wrap">
+        <div class="news-track">
+          <article class="news-card">
+            <div class="news-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+            </div>
+            <h3 class="news-title">APPRENTICE INNOVATION CHALLENGE 2016</h3>
+            <time class="news-time">10 hours ago</time>
+          </article>
+          <article class="news-card">
+            <div class="news-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+            </div>
+            <h3 class="news-title">APPRENTICE INNOVATION CHALLENGE 2016</h3>
+            <time class="news-time">16 hours ago</time>
+          </article>
+          <article class="news-card">
+            <div class="news-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+            </div>
+            <h3 class="news-title">RECORD NUMBER OF HIGHER APPRENTICES</h3>
+            <time class="news-time">22 hours ago</time>
+          </article>
+        </div>
+        <button type="button" class="news-nav news-prev" aria-label="Previous">&#8249;</button>
+        <button type="button" class="news-nav news-next" aria-label="Next">&#8250;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lower content blocks -->
+  <section class="blocks-section">
+    <div class="blocks-inner">
+      <a href="#" class="content-block">
+        <span class="block-tag">Global</span>
+        <h3 class="block-title">FIRST PRODUCTION</h3>
+        <p class="block-desc">Advanced systems delivery</p>
+      </a>
+      <a href="#" class="content-block">
+        <span class="block-tag">Global</span>
+        <h3 class="block-title">PROVIDING CYBER DEFENCE FOR</h3>
+        <p class="block-desc">Enterprise & government</p>
+      </a>
+      <a href="#" class="content-block">
+        <span class="block-tag">Global</span>
+        <h3 class="block-title">SWITCH FROM</h3>
+        <p class="block-desc">Legacy to next-gen platforms</p>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; Ingenieer. Engineering Excellence.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
